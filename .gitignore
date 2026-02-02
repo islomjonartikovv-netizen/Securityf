@@ -1,0 +1,5 @@
+suspicious_log.csv
+*.csv
+__pycache__/
+*.pyc
+.env
